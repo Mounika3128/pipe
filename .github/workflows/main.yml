@@ -12,4 +12,4 @@ jobs:
       - uses: docker/build-push-action@v6
         with:
             push: true
-            tags: beereddy2004/demo:latest
+            tags:  meghana688/flaskdoc:latest
